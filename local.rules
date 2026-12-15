@@ -1,0 +1,1 @@
+https://claude.ai/chat/9842cdfd-b05e-4bcf-b19b-9c6d57f842c4?artifact=cfd06dca-610e-4259-a677-679b20420589#:~:text=alert%20tcp%20any%20any%20%2D%3E%20192.168.56.102%2021%20(msg:%22LOCAL%20FTP%20Brute%20Force%20Attempt%22;%20flow:to_server%2Cestablished;%20content:%22PASS%22;%20detection_filter:track%20by_src%2C%20count%205%2C%20seconds%2060;%20sid:1000001;%20rev:1;)
